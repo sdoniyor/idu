@@ -1,0 +1,712 @@
+[
+    {
+      "question": "Dastur natijasini aniqlang   a=[1,2,3,4,5,6,7,8,9]; print(a[::-1])",
+      "options": ["[9, 8, 7, 6, 5, 4, 3, 2, 1]", "[10,9, 8, 7, 6, 5, 4, 3, 2, 1]", "[9, 8, 7, 6, 5, 4]", "[9]"],
+      "correctIndex": 0
+    },
+    {
+      "question": "Natijani aniqlang   s=[chr(i) for i in  range(65,70)];print(s)",
+      "options": ["['A', 'B', 'C', 'D', 'E']", "['A', 'B', 'C', 'D', 'E',’ A', 'B', 'C', 'D', 'E']", "['A', 'B', 'C', 'D', 'E',’F’]", "['A', 'E']"],
+      "correctIndex": 0
+      },
+    {
+      "question": "Quyidagi dastur nechta elementni chop etadi: s=[chr(i) for i in  range(65,70)];print(s)",
+      "options": ["5", "65", "6", "79"],
+      "correctIndex": 0
+    },
+   {
+      "question": "To’g’ri javobni toping  a='a1a2a3a4a5a6'; for i in range (1,10):     if not str(i) in a:    print(i)",
+      "options": ["7 8 9", "1 dan 6 gacha raqamlarni chop etadi", "1 dan 7 gacha raqamlarni chop etadi", "9 8 7 "],
+      "correctIndex": 0
+    },
+    {
+      "question": "To’g’ri javobni toping  a='a1a2a3a4a5a6'; for i in range (1,10):     if str(i) in a:    print(i)",
+      "options": ["1 dan 6 gacha raqamlarni chop etadi", "1 dan 7 gacha raqamlarni chop etadi", "a1a2a3a4a5a6 nichop etadi", "6 dan 1 gacha raqamlarni chop etadi"],
+      "correctIndex": 0
+    },
+    {
+      "question": "To’g’ri javobni toping  str1='olam'; str2='olma'; str1=str1.upper()+str2.lower(); print(str1)",
+      "options": ["OLAMolma", "OLAMolma OLAMolma", "olmaOLAM", "olmaOLAMOLAM  "],
+      "correctIndex": 0
+    },
+    {
+      "question": "To’g’ri javobni toping  str1='olam'; print(sorted(str1))",
+      "options": ["[‘a’, ‘l’, ‘m’, ‘o’]", "[‘a’, ‘l’, ‘m’, ‘m’]", "[‘o’, ‘l’, ‘m’, ‘a’]", "[‘a’, ‘a’, ‘a’, ‘a’]"],
+      "correctIndex": 0
+    },
+  {
+    "question": "To’g’ri javobni toping str1='olam'; str2='olma'; if sorted(str1)==sorted(str2): print('anogram so’zlar')",
+    "options": ["Anogram so’zlar", "palindrom so’zlar", "diagram so’zlar", "xatolik bor"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Buyruqlar natijasini aniqlang: a='a/aa///aaa'; print(list(a))",
+    "options": ["['a', '/', 'a', 'a', '/', '/', '/', 'a', 'a', 'a']", "['a', '/', 'a', 'a', '/', '/', '/', ' ', ' a', ' ']", "['a', '/', 'a', 'a', , 'a', 'a', 'a']", "['a', 'a']"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Buyruqlar natijasini aniqlang: a=['alfiya','samir',1]; print(a[0])",
+    "options": ["alfiya", "'alfiya','samir'", "'samir'", "'alfiyasamir'"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Buyruqlar natijasini aniqlang: a=[['alfiya','samir',1],['a','b',5]]; print(int(a[0][2])*int(a[1][2])*int(a[1][2]))",
+    "options": ["25", "5", "15", "32"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Buyruqlar natijasini aniqlang: a=['alfiya','samir',1]; print(a[1:2])",
+    "options": ["['samir']", "'alfiya','samir'", "['alfiya','samir',1]", "['alfiya','samir',2]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro’yxat oxiriga element qo’shish metodi bu",
+    "options": ["append()", "insert()", "join()", "capitalize()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Elementni o’chirishda foydalanadigan funktsiya",
+    "options": ["remove()", "remov()", "remowe()", "move()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "to’g’ri javobni tanlang: a=['a','s','1','1','1']; a.remove('1'); print(a)",
+    "options": ["['a', 's', '1', '1']", "a=['a','s','1','1','1']", "a=['a','s','']", "a=['a']"],
+    "correctIndex": 0
+  },
+  {
+    "question": "to’g’ri javobni tanlang: a=['a','s','1','1','1']; a.remove(a[1]); print(a)",
+    "options": ["['a', '1', '1', '1']", "['a']", "'a', '1', '1', '1'", "['1', '1', '1']"],
+    "correctIndex": 0
+  },
+  {
+    "question": "to’g’ri javobni tanlang: import math; print(math.factorial(7))",
+    "options": ["5040", "120", "5440", "3456"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: a=[x**2 for x in range(10)]; print(a)",
+    "options": ["[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]", "[0, 4, 9, 25, 36, 64, 81]", "[0, 81]", "(0, 1, 4, 9, 16, 25, 36, 49, 64, 81)"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: d=[x for x in range(30) if x%5==0]; print(d)",
+    "options": ["[0, 5, 10, 15, 20, 25]", "[0, 5, 10, 15, 20, 25, 30]", "[0, 5, 30]", "[0, 30]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur javobini aniqlang: my_list=(1,2,3,4,5,5,5,5,67,89); toplam=set(my_list); print(toplam)",
+    "options": ["{1, 2, 3, 4, 5, 67, 89}", "(1, 2, 3, 4, 5, 67, 89)", "[1, 2, 3, 4, 5, 67, 89]", "1, 2, 3, 4, 5, 67, 89"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur javobini aniqlang: toplam={2,3,3,3,5,67}; toplam.add(55); print(toplam)",
+    "options": ["{2, 67, 3, 5, 55}", "(2, 67, 3, 5, 55)", "[2, 67, 3, 5, 55]", "2, 67, 3, 5, 55"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur javobini aniqlang: toplam={2,3,3,3,5,67}; print(2 in toplam)",
+    "options": ["True", "False", "True, False", "Xatolik bor"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: f1=open('E:\\\\2222\\\\iroda1.txt', 'w'); n=100; for i in range(2, n+1, 2): f1.write(str(i)+'\\n'); f1.close()",
+    "options": ["Faylga 2,4,6....100 sonlarni chop etadi", "Faylga 2,8,12,…100 sonlarni chop etadi", "Faylga 1,4,5....100 sonlarni chop etadi", "Faylga 2 va ..100 sonlarni chop etadi"],
+    "correctIndex": 0
+  },
+  
+
+
+  {
+    "question": "Dastur natijasini aniqlang: x=3.14282632652782782; print(x); print(\"%.2f\" %x)",
+    "options": ["3.142826326527828; 3.14", "3.14; 3.142826326527828", "3.14", "Pi"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: import math; print(math.degrees(math.pi/4))",
+    "options": ["45", "0.76", "35", "69"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: import math; print(math.radians(180))",
+    "options": ["3.141592653589793", "6.28", "3", "0"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: x=5.2569876655; print(\"{:.4}\".format(x))",
+    "options": ["5.257", "5.256", "5.25", "5"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: x=1000000; print(f\"{x:_}\")",
+    "options": ["1_000_000", "1_00_00", "1_0_0", "1._000._000"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: ss='informatika'; print(ss[2:9:2])",
+    "options": ["frai", "frii", "rmat", "noma"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: s=[i//j for i in range(2,4) for j in range(1,5)]; print(s)",
+    "options": ["[2, 1, 0, 0, 3, 1, 1, 0]", "[0, 0, 3, 1, 1, 0]", "[2, 1, 0, 0]", "[2, 1, 0, 0, 3, 1, 1, 0, 0, 0]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi javob to’g’ri, agar s=[i**j for i in range(2,4) for j in range(1,5)]; print(s)",
+    "options": ["[2, 4, 8, 16, 3, 9, 27, 81]", "[2, 4, 8, 16, 3, 9, 27]", "[2, 4, 8, 16, 3, 9, 27, 81,100]", "[2, 4, 8, 16, 3, 9, 27, 81,1000]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Buyruqlar natijasini aniqlang: a=['a','s']; b=('*'.join(a)); print(b)",
+    "options": ["a*s", "as", "'a'*'s'", "sasa"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Buyruqlar natijasini aniqlang: a=['a','s','d']; b=('\\'.join(a)); print(b)",
+    "options": ["xatolik mavjud", "'a\\\\s\\\\d'", "'a','s','d'", "'asd'"],
+    "correctIndex": 0
+  },
+  
+
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: d=[x for x in range(34) if x%3==0 and x%6!=0]; print(d)",
+    "options": ["[3, 9, 15, 21, 27, 33]", "[3, 9, 15, 21, 27, 34]", "[3, 6, 15, 21, 27, 33, 34]", "[3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: d=[x for x in range(34) if x%3==0 and x%6!=0]; mn=set(d); print(mn)",
+    "options": ["{33, 3, 9, 15, 21, 27}", "[3, 9, 15, 21, 27, 33]", "{3, 9, 15, 21, 27, 34}", "[3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_list=[1,2,3,4,5,67,89]; my_list.remove(3); print(my_list)",
+    "options": ["[1, 2, 4, 5, 67, 89]", "[1,2,3,4,5,67,89]", "[1,2,3,3,4,5,67,89]", "[1,2,3,4,5,67,89,3,3]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_list=(1,2,3,4,5,67,89); my_list.remove(3); print(my_list)",
+    "options": ["программа xatolik mavjud", "[1, 2, 4, 5, 67, 89]", "[1,2,3,3,4,5,67,89]", "[1,2,3,4,5,67,89,3,3]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_tuple=(1,2,3,4,5,67,89); print(my_tuple[3])",
+    "options": ["4", "3", "5", "33"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_tuple=(1,2,3,4,5,67,89); print(my_tuple[1:3])",
+    "options": ["(2, 3)", "2, 3", "[2, 3]", "{2, 3}"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_tuple=(1,2,3,4,5,67,89); print(my_tuple[1:])",
+    "options": ["(2, 3, 4, 5, 67, 89)", "2, 3, 4, 5, 67, 89", "[2, 3, 4, 5, 67, 89]", "{2, 3, 4, 5, 67, 89}"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_tuple=(1,2,3,4,5,67,89); print(my_tuple[:4])",
+    "options": ["(1, 2, 3, 4)", "1, 2, 3, 4", "[1, 2, 3, 4]", "({1, 2, 3, 4})"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: a=[1,2,55,5,6]; for i in range(len(a)): if a[i]%2!=0: print(i,end='  ')",
+    "options": ["0 2 3", "0", "3", "0 3"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: a=[1,2,55,5,6]; s1=[]; for i in range(len(a)): if i%2!=0: s1.append(a[i]); print(s1)",
+    "options": ["[2, 5]", "[5, 5]", "[5, 3]", "[12, 5]"],
+    "correctIndex": 0
+  },
+   {
+    "question": "Dastur natijasini aniqlang: a=[4,2,7,8,6]; k=3; a.remove(a[k]); print(a)",
+    "options": ["[4, 2, 7, 6]", "[4, 2, 8, 6]", "[4, 2, 7, 8]", "[7, 6]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: f=open('E:\\\\2023\\\\Shahnoza.txt','w'); s=[i*i for i in range(10)]; f.write(str(s)); f.close()",
+    "options": ["[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]", "[0, 1, 4, 9, 16, 25, 36, 49]", "[0, 1, 4, 9, 16]", "[0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: f=open('E:\\\\2023\\\\Shahnoza.txt','w'); s=[5*5 for i in range(10)]; f.write(str(s)); f.close()",
+    "options": ["[25, 25, 25, 25, 25, 25, 25, 25, 25, 25]", "[25, 25, 25, 25, 25, 25, 25, 25,", "[25, 25, 25, 25]", "[25, 25, 25, 25, 25, 25, 25, 25, 25, 25, 25]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: a=[1,2]; s=[1,'a']; print(a+s)",
+    "options": ["[1, 2, 1, 'a']", "[1, 'a']", "[1, 2, 1]", "[1, 2, 1, 'aa']"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: import math; a=45; x=(math.cos(math.radians(a))); print(f\"{x:.2}\")",
+    "options": ["0.71", "90", "67", "0.6666"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur davomida bir nechta shartlarni tekshirish qanday amalga oshiriladi?",
+    "options": ["case", "select", "switch", "if-elif"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Elementni o’chirishda foydalanadigan funktsiya",
+    "options": ["remove()", "remov()", "remowe()", "move()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Pythonda cheksiz tsiklni qanday yaratish mumkin?",
+    "options": ["for i in range(10):", "while True:", "loop:", "repeat:"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Pythonda bo'sh ro'yxatni qanday yaratish mumkin?",
+    "options": ["list = {}", "list = []", "list = ()", "list = [None]"],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"exit\"ni kiritish orqali cheksiz tsiklni to’xtatish qanday amalga oshiriladi?",
+    "options": ["while True: if input() == \"exit\": break", "loop: until input() == \"exit\"", "for input() == \"exit\": infinite loop", "while input() != \"exit\": continue"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Boshqa ro'yxatdagi faqat noyob qiymatlarni o'z ichiga olgan ro'yxatni qanday yaratish mumkin?",
+    "options": ["list.unique()", "list.distinct()", "set(list)", "[x for x in list if list.count(x) == 1]"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Butun sonlarni saqlash uchun qanday ma'lumotlar turi qo'llaniladi?",
+    "options": ["float", "int", "number", "long"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Butunli bo'lish uchun qaysi operator ishlatiladi?",
+    "options": ["/", "//", "%", "div"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Buyruq natijasini aniqlang: print([i-9 for i in range(1, 11) if i % 2 != 0])",
+    "options": ["[-8, -6, -4, -2, 0]", "[8, 6, 4, 2, 0]", "[1,4,5,7,9,0]", "[1,4,5,7,9]"],
+    "correctIndex": 0
+  },
+   {
+    "question": "Buyruqlar natijasini aniqlang: a=['a','s','d']; b=('\\'.join(a)); print(b)",
+    "options": ["xatolik mavjud", "'a\\s\\d'", "'a','s','d'", "'asd'"],
+    "correctIndex": 0
+  },
+  {
+    "question": "color o'zgaruvchisining qiymatiga qarab turli xil kod bloklarini bajarish uchun tarmoqlanishdan qanday foydalanish mumkin?",
+    "options": ["if color == \"red\":", "switch color:", "case color is \"red\":", "choose color:"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur javobini aniqlang: toplam={2,3,3,3,5,67}; toplam.add(55); print(toplam)",
+    "options": ["{2, 67, 3, 5, 55}", "(2, 67, 3, 5, 55)", "[2, 67, 3, 5, 55]", "2, 67, 3, 5, 55"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: a=[1,2,55,5,6]; for i in range(len(a)): if a[i]%2!=0: print(i,end=' ')",
+    "options": ["0 2 3", "0", "3", "0 3"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: f1=open('E:\\\\2222\\\\iroda1.txt','w'); n=100; for i in range(2, n+1, 2): f1.write(str(i)+'\\n'); f1.close()",
+    "options": ["Faylga 2,4,6....100 sonlarni chop etadi", "Faylga 2,8,12,…100 sonlarni chop etadi", "Faylga 1,4,5....100 sonlarni chop etadi", "Faylga 2 va ..100 sonlarni chop etadi"],
+    "correctIndex": 0
+  },
+  {
+    "question": "dictionary (lug’at) bu",
+    "options": ["tartiblanmagan, o’zgaruvchan va indeksil to’plam.", "elementlar ketma-ketligini ifodalovchi, ko'p jihatlari bo'yicha ro'yxatga o'xshaydigan, lekin undan farqli ravishda o'zgarmaydigan (immutable) tur hisoblanadi.", "elementlar to'plami yoki ketma-ketligini saqlash uchun mo'ljallangan berilganlar turini ifodalaydi.", "tasodifiy tartibda va takrorlanmaydigan elementlardan tashkil topgan “konteyner”"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Elementlarni bir ro'yxatdan ikkinchisiga ko'chirish uchun tsikldan qanday foydalanish kerak?",
+    "options": ["new_list = old_list.copy()", "new_list = copy(old_list)", "for item in old_list: new_list.append(item)", "new_list = old_list.clone()"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_list=(1,2,3,4,5,67,89); my_list.remove(3); print(my_list)",
+    "options": ["dasturda xatolik mavjud", "[1, 2, 4, 5, 67, 89]", "[1,2,3,3,4,5,67,89]", "[1,2,3,4,5,67,89,3,3]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_list=[1,2,3,4,5,67,89]; my_list.remove(3); print(my_list)",
+    "options": ["[1, 2, 4, 5, 67, 89]", "[1,2,3,4,5,67,89]", "[1,2,3,3,4,5,67,89]", "[1,2,3,4,5,67,89,3,3]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Keltirilgan kod uchun to’g’ri javobni tanlang: my_tuple=(1,2,3,4,5,67,89); print(my_tuple[::])",
+    "options": ["(1, 2, 3, 4, 5, 67, 89)", "[1, 2, 3, 4, 5, 67, 89]", "{1, 2, 3, 4, 5, 67, 89}", "1, 2, 3, 4, 5, 67, 89"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kortej (tuple) bu",
+    "options": ["elementlar ketma-ketligini ifodalovchi, ko'p jihatlari bo'yicha ro'yxatga o'xshaydigan, lekin undan farqli ravishda o'zgarmaydigan (immutable) tur hisoblanadi.", "elementlar to'plami yoki ketma-ketligini saqlash uchun mo'ljallangan berilganlar turini ifodalaydi.", "tasodifiy tartibda va takrorlanmaydigan elementlardan tashkil topgan “konteyner”", "tartiblanmagan, o’zgaruvchan va indeksil to’plam."],
+    "correctIndex": 0
+  },
+  {
+    "question": "Notog’ri javobni aniqlang",
+    "options": ["Radio Button vidjeti orqali yaratilgan bir necha “tugmalar” ning birini tanlanishi ikkinchisini inkor etmaydi.", "Tkinterda Frame vidjeti vidjetlar guruhini tashkil qilish uchun konteyner sifatida ishlatiladi.", "Tkinter-dagi Menyu vidjeti foydalanuvchi grafik interfeysida ochiladigan menyular, kontekst menyulari va menyu panellarini yaratish imkoniyatini beradi.", "ScrolledText vidjetining asosiy vazifasi grafikali sohada matnli ma’lumotlarni akslantirish"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ob'ekt ma'lum bir sinfning namunasi ekanligini qanday tekshirish mumkin?",
+    "options": ["obj.typeOf()", "obj.instanceOf()", "isinstance(obj, MyClass)", "obj.isType()"],
+    "correctIndex": 2
+  },
+    {
+    "question": "Oldingi barcha shartlar bajarilmasa, else blokidagi kodni qanday bajarish kerak?",
+    "options": ["else:", "or_else:", "if not:", "otherwise:"],
+    "correctIndex": 0
+  },
+  {
+    "question": "or operatori yordamida tarmoqlanish qanday yaratiladi?",
+    "options": ["if condition1 and condition2:", "if condition1 or condition2:", "if condition1 || condition2:", "if condition1 | condition2:"],
+    "correctIndex": 1
+  },
+  {
+    "question": "O'zgarmas elementlar ketma-ketligini saqlash uchun qanday ma'lumotlar turi ishlatiladi?",
+    "options": ["list", "tuple", "set", "dictionary"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Pythonda bo'sh lug'at qanday yaratiladi?",
+    "options": ["dict = {}", "dict = []", "dict = ()", "dict = set()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Pythonda bo'sh ro'yxatni qanday e'lon qilish mumkin?",
+    "options": ["list = []", "list = {}", "list = ()", "list = [None]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qanday qilib ro'yxat elementlarini teskari tartiblash mumkin?",
+    "options": ["for item in reversed(list):", "for item in reverse(list):", "for item in list.reverse():", "for item in list[::-1]:"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi tsikl 1 dan 10 gacha toq sonlarni chiqarishga yordam beradi?",
+    "options": ["for i in range(1, 10, 2):", "for i in range(1, 10):", "for i in range(10, 1, -2):", "for i in range(1, 11):"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi javob to’g’ri, agar s=[i**j for i in range(3,9) for j in range(2,3)]; print(s)",
+    "options": ["[9, 16, 25, 36, 49, 64]", "[9, 16, 25, 36, 49]", "{9, 16, 25, 36, 49, 64}", "{9, 16, 25, 36, 49}"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi operator qiymat bo'yicha tenglikni tekshirish uchun ishlatiladi?",
+    "options": ["==", "=", "!=", ""],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi operator qiymat va tur bo'yicha tenglikni tekshirish uchun ishlatiladi?",
+    "options": ["==", "=", "===", "is"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Qaysi operator siklda keyingi iteratsiyaga o'tish uchun ishlatiladi?",
+    "options": ["skip", "pass", "continue", "next"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Qaysi operator sikldan chiqish uchun ishlatiladi?",
+    "options": ["break", "continue", "range", "while"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi operatori siklning navbatdagi iteratsiyasiga o'tish uchun ishlatiladi?",
+    "options": ["continue", "break", "while", "range"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qayta takrorlanadigan qiymatlar ro'yxatini qanday yaratish mumkin?",
+    "options": ["[1, 2, 3] * 3", "list.repeat([1, 2, 3], 3)", "list([1, 2, 3], 3)", "list * 3"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quyidagi dastur nechta elementni chop etadi: s=[chr(i) for i in range(65,70)]; print(s)",
+    "options": ["5", "65", "6", "79"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quyidagi fikrlardan qaysi biri noto’g’ri?",
+    "options": [
+      "Random() -[0.0, 10.0) yarim ochiq diapozondagi tasodifiy sonlarni generatsiya qiladi.",
+      "Choice(s) - s ketma-ketlikdan tasodifiy elementni tanlab oladi.",
+      "Shuffle(s) - s o`zgaruvchan ketma-ketlik elementlarini joyiga joylashtiradi.",
+      "Normalvariate(mu, sigma) - normal holatda taqsimlangan ketma-ketlikdan raqamni chiqaradi. Bu yerda mu- o`rtacha, sigma-o`rta kvadratli (sigma>0) sonlar."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quyidagi Python kodlaridan qaysi biri fayldan o'qish uchun ishlatiladi?",
+    "options": [
+      "read_file(\"filename.txt\")",
+      "open(\"filename.txt\", \"r\").read()",
+      "read(\"filename.txt\")",
+      "with open(\"filename.txt\") as f: f.read()"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Quyidagi sikl opsiyalaridan qaysi biri kod blokini ma’lum marta bajarish uchun ishlatiladi?",
+    "options": [
+      "for item in sequence:",
+      "while condition:",
+      "do-while condition:",
+      "loop condition:"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro‘yxat oxiriga element qo‘shish uchun qaysi usuldan foydalaniladi?",
+    "options": ["append()", "insert()", "add()", "extend()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro‘yxat uzunligini aniqlash uchun qaysi usuldan foydalaniladi?",
+    "options": ["size()", "length()", "len()", "count()"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Ro‘yxatda element mavjudligini tekshirish uchun qaysi operator ishlatiladi?",
+    "options": ["in", "contains", "exists", "has"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro‘yxatdagi elementni qiymati bo‘yicha olib tashlash uchun qaysi usul qo‘llaniladi?",
+    "options": ["delete()", "remove()", "pop()", "discard()"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Ro‘yxatdagi oxirgi elementni olib tashlash uchun qaysi usuldan foydalaniladi?",
+    "options": ["remove()", "delete()", "pop()", "discard()"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Ro‘yxatni kamayish tartibida tartiblash uchun qaysi usuldan foydalaniladi?",
+    "options": ["sort(reverse=True)", "sort()", "sort_desc()", "reverse_sort()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro‘yxatni to‘plamga aylantirish uchun qaysi usuldan foydalaniladi?",
+    "options": ["set(list)", "list.to_set()", "list.convert_set()", "to_set(list)"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro’yxat oxiriga element qo’shish metodi bu",
+    "options": ["append()", "insert()", "join()", "capitalize()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro’yxatlar bilan ishlashda qo’llaniladigan metodlarga oid noto'g'ri fikrlarni ko'rsating",
+    "options": [
+      "insert(index): Ro'yxatga index indeksi bo'yicha item elementini qo'shish;",
+      "append(item): ro'yxat oxiriga item elementini qo‟shish;",
+      "clear(): ro'yxatni tozalash, ya`ni ro'yxatdagi barcha elementlarni o'chirish;",
+      "reverse(): ro'yxat elementlarini teskari tartibda joylashtirish uchun qo'llaniladi."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Roʻyxatdagi barcha elementlarni olib tashlash uchun qaysi usuldan foydalaniladi?",
+    "options": ["list.clear()", "list.remove_all()", "list.delete_all()", "list.erase()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatdagi barcha elementlarni qanday olib tashlash mumkin?",
+    "options": ["list.clear()", "list.remove_all()", "list.delete_all()", "list.erase()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatdagi birinchi juft sonni topish uchun tsikldan qanday foydalanish kerak?",
+    "options": [
+      "for num in numbers: if num % 2 == 0: break",
+      "for num in numbers: if_even(num): continue",
+      "for num in numbers: if num % 2 == 0: return num",
+      "for num in numbers: if_even(num): break"
+    ],
+    "correctIndex": 0
+  },
+   {
+    "question": "Ro'yxatdagi elementlarni takrorlash uchun for tsikli qanday yaratiladi?",
+    "options": ["for element in list:", "for i in range(len(list)):", "foreach element in list:", "iterate list with for:"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatdagi elementlarning tartibini qanday o'zgartirish mumkin?",
+    "options": ["list.reverse()", "reversed(list)", "list.invert()", "list.flip()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatdagi elementni indeks bo'yicha qanday olib tashlash mumkin?",
+    "options": ["list.remove(index)", "list.delete(index)", "del list[index]", "list.pop(index)"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Ro'yxatdagi elementni indeks bo'yicha qanday olish mumkin?",
+    "options": ["list[index]", "list.get(index)", "list.element(index)", "list.at(index)"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatdagi elementni qiymat bo'yicha qanday olib tashlash mumkin?",
+    "options": ["list.remove(item)", "list.delete(item)", "list.pop(item)", "list.discard(item)"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatni kamayish tartibida qanday tartiblash mumkin?",
+    "options": ["list.sort(reverse=True)", "list.reverse()", "sorted(list, reverse=True)", "list.sort_desc()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatni nusxalash uchun qaysi usuldan foydalaniladi?",
+    "options": ["list.copy()", "copy(list)", "list.clone()", "list.duplicate()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ro'yxatning oxirgi elementini qanday aniqlash mumkin?",
+    "options": ["list.last()", "list[-1]", "list.end()", "list.tail()"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Ro'yxatning oxirgi elementini qanday olish mumkin?",
+    "options": ["list[-1]", "list.last()", "list.tail()", "list.get_last()"],
+    "correctIndex": 0
+  },
+  {
+    "question": "tog’ri javobni aniqlang: dict_mis = dict({1:'Axmedova Munavvara', 2:'Radjabova Zebo'}); print(len(dict_mis[1]))",
+    "options": ["18", "17", "19", "21"],
+    "correctIndex": 0
+  },
+  {
+    "question": "value o'zgaruvchisining turiga qarab kodni bajarish uchun tarmoqlanishdan qanday foydalanish kerak?",
+    "options": ["if type(value) == int:", "if value.type() == int:", "when type(value) == \"int\":", "check value is int:"],
+    "correctIndex": 0
+  },
+  {
+    "question": "x = 0 va s=0 dastlabki qiymatlar uchun s o’zgaruvchining oxirgi qiymatini aniqlang, agar while x < 11: x += 1; s += x; print(s) buyruqlar bajarilsa",
+    "options": ["66", "65", "55", "56"],
+    "correctIndex": 0
+  },
+  {
+    "question": "x = 0 va s=0 dastlabki qiymatlar uchun s o’zgaruvchining oxirgi qiymatini aniqlang, agar while x > 11: x += 1; s += x; print(s) buyruqlar bajarilsa",
+    "options": ["dastur hech qanday natija bermaydi", "65", "55", "56"],
+    "correctIndex": 0
+  },
+  {
+    "question": "x o'zgaruvchisi 10 dan katta bo'lsagina kod bajarilishi ta’minlovchi shart qanday bo’lishi mumkin?",
+    "options": ["if x > 10:", "when x > 10:", "check x > 10:", "if greater than 10: x"],
+    "correctIndex": 0
+  },
+  {
+    "question": "x o'zgaruvchisi juft son ekanligini qanday tekshirish mumkin?",
+    "options": ["if x % 2 == 0:", "if is_even(x):", "when x % 2 == 0:", "check_even(x):"],
+    "correctIndex": 0
+  },
+  {
+    "question": "x o'zgaruvchisi musbat son ekanligini qanday tekshirish mumkin?",
+    "options": ["if x > 0:", "if x >= 0:", "when x positive:", "check_positive(x):"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Berilgan dastur natijasini aniqlang: import math; x1 = 0; y1 = 0; x2 = -3; y2 = -4; masofa2 = math.dist([x1, y1], [x2, y2]); print(masofa2)",
+    "options": ["5.0", "5", "6", "25.0"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Berilgan dastur natijasini aniqlang: lug_misol = {1:'Azizova Sayyora', 2:'Asilova Sayyora', 3:'Begmatova Nigora'}; lug_misol.pop(2); print(lug_misol)",
+    "options": [
+      "{1: 'Azizova Sayyora', 3: 'Begmatova Nigora'}",
+      "{1: 'Azizova Sayyora', 2: 'Asilova Sayyora'}",
+      "{2: 'Asilova Sayyora', 3: 'Begmatova Nigora'}",
+      "Xatolik berihi aniq"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Berilgan dastur natijasini aniqlang: lug_misol = {1:'Azizova Sayyora', 2:'Asilova Sayyora', 3:'Begmatova Nigora'}; lug_misol.popitem(); print(lug_misol)",
+    "options": [
+      "{1: 'Azizova Sayyora', 3: 'Begmatova Nigora'}",
+      "{1: 'Azizova Sayyora', 2: 'Asilova Sayyora'}",
+      "{2: 'Asilova Sayyora', 3: 'Begmatova Nigora'}",
+      "Xatolik berihi aniq"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Berilgan dastur natijasini aniqlang: names = ['Salim', 'Sarvar', 'Sardor']; enumNames = enumerate(names, 2021); print(list(enumNames))",
+    "options": [
+      "[(2021, 'Salim'), (2022, 'Sarvar'), (2023, 'Sardor')]",
+      "[(2021, 'Salim'), (2021, 'Sarvar'), (2021, 'Sardor')]",
+      "[(2022, 'Salim'), (2022, 'Sarvar'), (2022, 'Sardor')]",
+      "[(2023, 'Salim'), (2022, 'Sarvar'), (2021, 'Sardor')]"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Berilgan dastur natijasini aniqlang: for i in reversed(range(70,77,7)): print(i,end=' ')",
+    "options": ["70", "76 75 74 73 72 71 70", "76 74 72 70", "70 77"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Berilgan dastur natijasini aniqlang: lug_misol = {1:'Azizova Sayyora', 2:'Asilova Sayyora', 3:'Begmatova Nigora'}; lug_misol.clear(); print(lug_misol)",
+    "options": [
+      "{}",
+      "{1: 'Azizova Sayyora', 2: 'Asilova Sayyora'}",
+      "{2: 'Asilova Sayyora', 3: 'Begmatova Nigora'}",
+      "Xatolik berihi aniq"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Berilganlar uchun natijaini aniqlang: list1 = [3,5,4,8,6,33,22,18,76,1]; result = list(filter(lambda x: (x%2 != 0), list1)); print(result)",
+    "options": ["[3, 5, 33, 1]", "[3, 4, 33, 1]", "[3, 5, 4, 8, 6, 76, 1]", "[3, 4, 8, 6, 33, 22, 18, 1]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Bir nechta shartlarga ega bo'lgan tarmoqlanish qanday yaratish mumkin?",
+    "options": ["if condition1 and condition2:", "if condition1 & condition2:", "if condition1 or condition2:", "if condition1 || condition2:"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: s=[i//j for i in range(3,9) for j in range(2,3)]; print(s)",
+    "options": ["[1, 2, 2, 3, 3, 4]", "[0, 0, 3, 1, 1, 0]", "[2, 1, 0, 0,3]", "[2, 1, 0, 0, 3, 1, 1, 0,0,0]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: x=5.2569876655; print(\"{:.4}\".format(x))",
+    "options": ["5.257", "5.256", "5.25", "5"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: a=[1,2,55,5,6]; s1=[]; for i in range(len(a)): if i%2!=0: s1.append(a[i]); print(s1)",
+    "options": ["[2, 5]", "[5, 5]", "[5, 3]", "[12, 5]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: a=[4,2,7,8,6]; k=3; a.remove(a[k]); print(a)",
+    "options": ["[4, 2, 7, 6]", "[4, 2, 8, 6]", "[4, 2, 7, 8]", "[7, 6]"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: aa = [[200,0,0,100],[2,3,5,8],[2,3,5,8]]; print(len(aa))",
+    "options": ["3", "12", "8", "3,4,4"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dastur natijasini aniqlang: aa = [[200,0,0,100],[2,3,5,8]]; print(len(aa))",
+    "options": ["2", "4", "8", "2,4"],
+    "correctIndex": 0
+  },
+   {
+    "question": "Buyruqlar natijasini aniqlang: print(list(\"rodina\"))",
+    "options": ["", "['rodina']", "rodina", "['r', 'd', 'i', 'a']"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Dastur natijasini aniqlang: a=lambda a,b,k,l: (a+b)*(k+l); print(a(3,4,5,6))",
+    "options": ["77", "78", "76", "75"],
+    "correctIndex": 0
+  }
+]

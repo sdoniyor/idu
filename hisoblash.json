@@ -1,0 +1,344 @@
+[
+  {
+    "question": "Kompyuterning mikroprosessoridagi tranzistorlarning bir sekundda o’z holatini o’zgartirishlarining soni nima deb ataladi?",
+    "options": ["kompyuterning takt chastotasi", "kompyuterning quvvati", "kompyuterning sinfi", "kompyuterning takt uzunligi"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi dasturlanadigan mexanik qurilma avval paydo bo’lgan?",
+    "options": ["mexanik soatlar", "musiqali sandiqchalar", "to’quv stanoklari", "analitik mashina"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Birinchi analitik mashina kim tomonidan o’ylab chiqilgan?",
+    "options": ["Bebbij", "Leybnis", "Paskal", "Napoleon"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kim birinchi dasturchi nomi bilan tarixda qolgan?",
+    "options": ["Ada Lavs", "Paskal", "fon Neyman", "Algol"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Bebbijning analitik mashinasi necha qismdan iborat bo’lishi kerak edi?",
+    "options": ["4", "3", "5", "6"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Bebbijning analitik mashinasi hisoblash natijalarini qayerga chiqarishi mo’ljallangan edi?",
+    "options": ["perfolentaga", "perfokartaga", "chop etish qurilmasiga", "ekranga"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Tarixdagi birinchi analitik mashina qayerda o’ylab topilgan?",
+    "options": ["Angliyada", "AQShda", "Fransiyada", "Rossiyada"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tarixdagi birinchi mexanik tabulyator qayerda ishlatilgan?",
+    "options": ["AQShda", "Angliyada", "Fransiyada", "Rossiyada"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Elektron hisoblash mashinalari haqidagi qaysi tasdiqlar to’g’ri: 1) ular elektr quvvati bilan ishlaydi; 2) ular elektron asboblar asosida yasaladi?",
+    "options": ["1 va 2", "2", "1", "hech biri"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Elektron hisoblash mashinalari qaysi sanoq sistemasi asosida ishlaydi?",
+    "options": ["ikkilik", "o’nlik", "o’n oltilik", "o’ttiz ikkilik"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kompyuter tizimlari umumiy maqsadiga ko`ra necha xil turda quriladi?",
+    "options": ["barcha javoblar to`g`ri", "bir kompyuterli", "ko’p kompyuterli", "ko’p protsessorli tizimlar"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Buyruq va ma’lumotlar oqimiga parallel ishlov beruvchi, ya’ni bitta katta masalaning har xil bo’laklarini yechuvchi prosessorlar to’plamidan tashkil topgan arxitektura qanday nomlanadi.",
+    "options": ["Bir turda bo’lmagan HT", "Ko’p prosessorli HT", "Bir turdagi HT", "Ko’p mashinali HT"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Turli xildagi qurilmalarni boshqarish va ushbu qurilmalar bilan ulardan foydalanuvchilar o‘rtasidagi aloqalarni, ya’ni interfeyslarni tashkil qilish vazifalarini bajaruvchi kompyuterlar bu…",
+    "options": ["O‘rnatilgan kompyuterlar – mikrokontrollerlar", "Serverlar", "Ishchi stansiyalardan iborat komplekslar(Klasterlar)", "Meynfremlar"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Yuqori tezlikda ishlovchi tarmoqlar yordamida o‘zaro bog‘langan shaxsiy kompyuterlar, ularning tarkibiga kirgan kompyuterlaming resurslarini yagona masalani yechish uchun yo‘naltira oladigan maxsus dasturiy vositalar tashkil topgan kompyuterlar qanday nomlanadi.",
+    "options": ["Ishchi stansiyalardan iborat komplekslar(Klasterlar)", "Serverlar", "O‘rnatilgan kompyuterlar – mikrokontrollerlar", "Meynfremlar"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Unumdorligi tezkor serverlarning unumdorligidan uncha katta emas, ammo ularda ma’lumotlarni kompyuterga kiritish-chiqarish jarayonlari juda katta tezliklarda amalga oshiriladi. Ular juda katta-katta terabaytlarda o‘lchanadigan diskli xotiralarga egadir.",
+    "options": ["Meynfremlar", "Serverlar", "O‘rnatilgan kompyuterlar – mikrokontrollerlar", "Ishchi stansiyalardan iborat komplekslar(Klasterlar)"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tizimli plataning eng muhim mikrosxemalaridan biri hisoblanadi, chunki u kompyuterning dastlabki ishga tushirilishi uchun zarur bo’lgan, to’g’ridan-to’g’ri ishlab chiqaruvchi tomonidan o’rnatilgan muhim dasturlarni o’z ichiga oladi.",
+    "options": ["BIOS", "Yadro", "Chipset", "Mikroprotsessor"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kompyuterning (Ish unumdorligi) ishlash tezligi qaysi ko’rsatgichlar bilan o`lchanadi.",
+    "options": ["barcha javoblar to`g`ri", "MIPS (Million Instruction Per Second)", "MFLOPS (Million of Floating Point Operation Per Second)", "TFLOPS (sekundiga trillion operasiyalar)"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kompyuter konfigurasiyasi nimani bildiradi?",
+    "options": ["uning tarkibiga kiruvchi qurilmalar va ularning asosiy parametrlari", "kompyuterga o’rnatilgan dasturiy ta’minot", "kompyuterning tarmoqda tutgan o’rni", "kompter korpusi va uning elektr ta’minoti bloki parametrlari"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kompyuterning eng ixcham konfigurasiyasidagi asosiy bloklarini ko’rsating",
+    "options": ["1, 2, 3", "1, 2, 3, 4", "1, 2, 3, 4, 6", "barchasi"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kompyuterning prosessor (tizim) blokida kamida qaysi qurilmalar bo’lishi kerak",
+    "options": ["barchasi", "1, 2, 3", "1, 2, 3, 4", "1, 2, 3, 4, 5"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Kompyuterning asosiy platasi nima vazifa bajaradi?",
+    "options": ["kompyuterning boshqa qurilmalarini bir-biri bilan bog’laydi", "kompyuterning barcha qurilmalarini elektr kuchlanishi bilan ta’minlaydi", "kompyuterning barcha qurilmalarini boshqarib boradi", "kompyuterning barcha qurilmalarini konfliktsiz ishlashini ta’minlaydi"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Chipset nimaga xizmat qiladi?",
+    "options": ["asosiy plata yasash uchun", "tezkor xotira yig’ish uchun", "videoprosessor platasini yig’ish uchun", "dasturiy ta’minotni boshqarish uchun"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Qaysi qurilmalar odatda asosiy plataga joylangan bo’ladi",
+    "options": ["barchasi", "1 va 2", "1 va 3", "2 va 3"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Registr nima?",
+    "options": ["Ma’lumotlarni ikkilik shaklida vaqtinchalik saqlab turish uchun mo’ljallangan qurilma", "Ma’lumotlarni mashina kodlarida saqlab turuvchi xotira bo’lagi", "Ma’lumotlarni assembler tilida saqlab turuvchi qurilma", "Ma’lumotlarni ma’lum vaqtgacha o’noltilik Kodda saqlab turuvchi xotira bloki"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kon’yuktor deb…",
+    "options": ["Mantiqiy ko’paytirish operatsiyasini amalga oshiruvchi element", "Mantiqiy inkor operatsiyasini amalga oshiruvchi element", "mantiqiy qo’shish operatsiyasini amalga oshiruvchi element", "mantiqiy inkor etuvchi mantiqiy operatsiyani amalga oshiruvchi element"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Dizyunktor deb…",
+    "options": ["Mantiqiy qo’shish operatsiyasini amalga oshiruvchi element", "Mantiqiy ko’paytirish operatsiyasini amalga oshiruvchi element", "Mantiqiy inkor operatsiyasini amalga oshiruvchi element", "mantiqiy inkor etuvchi mantiqiy operatsiyani amalga oshiruvchi element"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Invertor deb…",
+    "options": ["Mantiqiy inkor operatsiyasini amalga oshiruvchi element", "Mantiqiy qo’shish operatsiyasini amalga oshiruvchi element", "Mantiqiy ko’paytirish operatsiyasini amalga oshiruvchi element", "Mantiqiy inkor etuvchi mantiqiy operatsiyani amalga oshiruvchi element"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi mantiqiy element belgisi ko’rsatilgan: \\",
+    "options": ["NOT", "AND", "OR", "not– OR"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi mantiqiy element belgisi ko`rsatilgan: v",
+    "options": ["YOKI", "VA", "EMAS", "YOKI – EMAS"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi mantiqiy element belgisi ko`rsatilgan: *",
+    "options": ["AND", "OR", "NOT", "NOT-OR"],
+    "correctIndex": 0
+  },
+  {
+    "question": "NOT operatsiyasi yordamida qaysi amal bajariladi.",
+    "options": ["Mantiqiy inkor", "Mantiqiy qo’shish", "Mantiqiy ko’paytirish", "Signallarni qo’shish"],
+    "correctIndex": 0
+  },
+  {
+    "question": "OR operatsiyasi yordamida qaysi amal bajariladi.",
+    "options": ["Mantiqiy qo’shish", "Mantiqiy inkor", "Mantiqiy ko’paytirish", "Signallarni qo’shish"],
+    "correctIndex": 0
+  },
+  {
+    "question": "AND operatsiyasi yordamida qaysi amal bajariladi.",
+    "options": ["Mantiqiy ko’paytirish", "Mantiqiy inkor", "Mantiqiy qo’shish", "Signallarni qo’shish"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Trigger bu…",
+    "options": ["Ikkita muvozanat holatiga ega bo’lgan element", "Mantiqiy elementlar soniga teng muvozanat holatli element", "Muvozanat holatiga ega bo’lgan element", "Bitta muvozanat holatiga ega bo’lgan element"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Trigger nima uchun xizmat qiladi.",
+    "options": ["Bitta mantiqiy o’zgaruvchini qiymatini saqlash uchun", "Bitta mantiqiy o’zgaruvchiga mos keluvchi kodni o’zgartirish", "Bir necha mantiqiy o’zgaruvchi qiymatini qo’shish", "mantiqiy o’zgaruvchilar qiymatini uzatish"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Shifrator nima uchun qo’llaniladi?",
+    "options": ["O’nlik sanoq sistemasini ikkilik kodiga o’tkazish uchun", "Saqlangan sonni siljitish uchun", "Ikkilik kodni bir ko’rinishdan ikkinchisiga o’tkazishda", "Bir qancha mantiqiy qiymatlarni qo’shishi uchun"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Summator bu…",
+    "options": ["Ikkilik sonlarni qo’shuvchi mantiqiy sxema", "Axborot saqlovchi, yig’uvchi va uzatuvchi mantiqiy sxema", "Bir necha turg’un holatga ega bo’lgan mantiqiy elementlarning chiqish signallarining yig’indisi", "O’nlik sonlarni ikkilikga aylantirib qo’shuvchi sxema"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Multipleksor bu…",
+    "options": ["Bir necha kirishlarning birini tanlovchi va chiqishga ulovchi qurilma", "Axborot saqlovchi, yig’uvchi va uzatuvchi mantiqiy sxema", "Ikkilik sonlarni qo’shuvchi mantiqiy sxema", "Bir necha turg’un holatga ega bo’lgan mantiqiy elementlarning chiqish signallarining yig’indisi"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Arifmetik amallarni bajaruvchi qurilma qanday nomlanadi.",
+    "options": ["Summator", "deshifrator", "multipleksor", "trigger"],
+    "correctIndex": 0
+  },
+   {"question":"Kod so’zlarini kiritish va chiqarish usullari bo’yicha mantiqiy qurilmalar bo’linadi.","options":["Ketma-ket, parallel usul","Raqamli, impuls usuli","Aralash va arifmetik usullari","Sinusoidal va arrasimon usullar"],"correctIndex":0},
+  {"question":"Demultipleksor qanday asosiy funktsiyani amalga oshiradi.","options":["Bir kanaldan kelayotgan ketma-ket signallarni parallel kanallarga tarmoqlantiruvchi qurilma","Ma’lumotlarni saqlovchi va invertirlovchi","Parallel kelayotgan ma’lumotlarni bir kanalga uzatuvchi qurilma","To’g’ri javob yo’q"],"correctIndex":0},
+  {"question":"Demultipleksorlar asosan qayerlarda qo’llaniladi.","options":["Dekodirlash sxemalarida","Kuchaytirgich sxemalarida","Axborot saqlash sxemalarida","Invertirlash sxemalarida"],"correctIndex":0},
+  {"question":"Odatda demultipleksorlar qancha kiritish va chiqarish o’zgartirishlariga ega.","options":["Bitta kirish va N ta chiqish","2 ta kirish va bitta chiqish","N ta kirish va bitta chiqish","4 ta kirish va 4 ta chiqish"],"correctIndex":0},
+  {"question":"Ma’lumotlarni ketma-ket qabul kiluvchi 8 razryadli registrni qurish uchun nechta trigger zarur bo’ladi.","options":["8","4","1","16"],"correctIndex":0},
+  {"question":"Ma’lumotlarni ketma-ket qabul kiluvchi 4 razryadli registrni qurish uchun nechta trigger zarur bo’ladi.","options":["4","8","1","16"],"correctIndex":0},
+  {"question":"Butun sonlar quydagicha ifodalanadi.","options":["Ishorali va ishorasiz","Ishorali","Ishorasiz","Suriluvchi nuqtali sonlar"],"correctIndex":0},
+  {"question":"Suriluvchi nuqtali sonning IEEE standartidagi formatlari.","options":["3,14 0,195","2i","-1 -2","45a"],"correctIndex":0},
+  {"question":"Sonning eksponentasi bu…","options":["Darajalar, tartiblar","Butun qismi","Davriy qismi","Barchasi to`g`ri"],"correctIndex":0},
+  {"question":"25 sonini ikkilik kodda ifodalang.","options":["00100101","101100110","10100100","10010010"],"correctIndex":0},
+  {"question":"0 sonini ikkilik kodda ifodalang.","options":["00","10","0000","11"],"correctIndex":2},
+
+  
+  
+  {"question":"Prosessorning ishlashi asosan nechta asosiy bosqichlardan iborat.","options":["5","4","3","2"],"correctIndex":1},
+  {"question":"Protsessor buyrug`I bu…","options":["barcha javob to`g`ri","bu qanday harakat bajarilishi haqidagi maxsus ikkilik kodli so’zlar birligi","operasiya kodi bo’lib, operandlar joylashgan manzilli qism (A1, A2)","asosiy xotirada operandlarning joylashgan o’rni va ular qay tarzda aniqlanishini bildiradi"],"correctIndex":0},
+  {"question":"Umumiy vazifali registrlarni ko`rsating.","options":["AX, BX, CX, DX","MOV, MOVE, LOAD","ADD, SUB, MUL, DIV","CS, SS, DS, ES"],"correctIndex":0},
+  {"question":"Ma`lumotlarni uzatish buyruqlari berilgan qatorni ko`rsating.","options":["MOV, XCHG, IN, OUT, PUSH, POP","ADD, ADC, SUB, INC, DEC, MUL","AND, OR, XOR, SHL, SHR, NOT","AX, BX, CX, DX, AL, BL, CL, DL"],"correctIndex":0},
+  {"question":"Arifmetik operatsiya buyruqlari berilgan qatorni ko`rsating.","options":["ADD, ADC, SUB, INC, DEC, MUL","MOV, XCHG, IN, OUT, PUSH, POP","AND, OR, XOR, SHL, SHR, NOT","AX, BX, CX, DX, AL, BL, CL, DL"],"correctIndex":0},
+  {"question":"Mantiqiy operatsiya buyruqlari berilgan qatorni ko`rsating.","options":["AND, OR, XOR, SHL, SHR, NOT","MOV, XCHG, IN, OUT, PUSH, POP","ADD, ADC, SUB, INC, DEC, MUL","AX, BX, CX, DX, AL, BL, CL, DL"],"correctIndex":0},
+  {"question":"Bitta adresga ega buyruqlar qatorini ko`rsating?","options":["ADD B","LOAD R1 R2","SUB A,B","STORE R1,R2"],"correctIndex":0},
+  {"question":"Ikki adresga ega buyruq noto`g`ri berilgan qatorini ko`rsating?","options":["STORE R1 R2","ADD B","LOAD R1,R2","MUL R1,R2,R3"],"correctIndex":1},
+  {"question":"Kompyuterning apparat va dasturiy ta’minoti o’rtasidagi interfeys – bu …?","options":["buyruqlar tizimi arxitekturasi","komplyator","operatsion tizim","yuqori darajali dasturlash tillari"],"correctIndex":0},
+  {"question":"Stek xotirada ishlash tamoyili qaysi javobda to’g’ri ko’rsatilgan?","options":["LIFO - Last In First Out","FIFO - First In First Out","LILO - Liner In Liner Out","FILO - Free In Liner Out"],"correctIndex":0},
+  {"question":"Stekda qanday operatsiyalarni bajarish mumkin?","options":["pop va push","push","pop","push va add"],"correctIndex":0},
+  {"question":"Xotiraga maxsus kirish arxitekturasida asosiy xotiraga murojaat qilishda qanday buyruqlar ishlatiladi?","options":["load va store","load","store","load va move"],"correctIndex":0},
+  {"question":"Xotiraga stekli murojat qiluvchi push buyrug`ining vazifasi nimadan iborat.","options":["ma'lumotlarni stekga surish","ma'lumotlarni stekdan chiqarish","stack yordamida hisob-kitoblarni tavsiflashda","ma`lumotlarni teskari tasvirlashda"],"correctIndex":0},
+  {"question":"Xotiraga stekli murojaat qiluvchi pop buyrug`ining vazifasi nimadan iborat.","options":["ma'lumotlarni stekdan chiqarish","ma'lumotlarni stekga surish","stack yordamida hisob-kitoblarni tavsiflashda","ma'lumotlarni teskari tasvirlashda"],"correctIndex":0},
+  {"question":"Registr arxitekturasi operandlarning registrlarda buyruqlarining quydagi formati ajratiladi.","options":["barcha javob to`g`ri.","registr-registr.","registr-xotira.","xotira-xotira."],"correctIndex":0},
+  {"question":"Adreslashning qaysi turida buyruqda manzil ma'lumotlari bo’lmaydi?","options":["bilvosita adreslash;","bevosita adreslash;","registrli adreslash;","indeksli adreslash."],"correctIndex":0},
+  {"question":"Qanday adreslash usulida buyruqning manzil maydoni manzil o'rniga operand yoziladi?","options":["bevosita adreslash;","bilvosita adreslash;","registrli adreslash;","indeksli adreslash."],"correctIndex":0},
+  {"question":"Manzil kodi murojaat qilingan xotira yacheykasining raqamini to'g'ridan-to'g'ri ko'rsatadigan adreslash usuli qaysi?","options":["to’g’ridan-tog’ri adreslash","bilvosita adreslash;","registrli adreslash;","indeksli adreslash."],"correctIndex":0},
+  {"question":"Buyruqning manzil maydoni protsessor registrini ko’rsatadigan adreslash turi qaysi javobda to’g’ri ko’rsatilgan?","options":["registrli adreslash","to’g’ridan-tog’ri adreslash","indeksli adreslash","bevosita adreslash."],"correctIndex":0},
+  {"question":"Jumlani davom ettiring. Indeksli adreslashda har bir amaldan so'ng indeks registrining tarkibi ...","options":["1 ga oshiriladi;","1 ga kamaytiriladi;","2 ga oshiriladi;","2 ga kamaytiriladi."],"correctIndex":0},
+  {"question":"Buyruqlarga ishlov berish birligi qo'shni xotira kataklarida joylashgan ma'lumotlar blokidan iborat bo’lgan adreslash turi qanday nomlanadi?","options":["blokli adreslash;","to’g’ridan-tog’ri adreslash","indeksli adreslash;","bevosita adreslash."],"correctIndex":0},
+  {"question":"Berilgan manzilga hech qanday shartlarni tekshirmasdan o'tishni ta'minlaydigan buyruq qanday nomlanadi?","options":["shartsiz o'tish buyrug'i;","shartli o’tish buyrug'i;","protsedura chaqiruvchi;","protseduradan qaytish."],"correctIndex":0},
+  {"question":"Assambler tilida shartsiz o’tishlarni belgilash uchun qanday so’z ishlatiladi?","options":["jump;","branch;","start;","continue;"],"correctIndex":0},
+  {"question":"Jumlani davom ettiring. Uzilishlar – bu …","options":["dasturning o'zi emas, balki boshqa sabablar bilan bog'liq bo'lgan boshqaruv oqimidagi o'zgarishlar;","dasturdagi o’zgarishlar;","dasturdagi istisno;","dastur ishini yakunlash."],"correctIndex":0},
+  {"question":"Bevosita adreslashning afzalligi:","options":["ma’lumotlarni uzatishda vaqtinchalik ushlanishlar oldini olish;","dasturni qayta uzatish zarurati;","dastur yozishdagi qulaylik;","registrda saqlash."],"correctIndex":0},
+  {"question":"Eng kichik xotira qurilmasini ko`rsating?","options":["Registr","kesh-xotira","tezkor xotira","doimiy xotira"],"correctIndex":0},
+  {"question":"Xotirani iyerarxik tuzilishda quydagi qaysi parametrlar hisobga olingan.","options":["barcha javob to`g`ri","Xotira hajmi","narx","murojat vaqti"],"correctIndex":0},
+  {"question":"Dasturlarni bajarilishi davomida hosil bo‘ladigan oraliq natijalarni va boshqarish buyruqlarini vaqtincha saqlash vazifalarini bajaruvchi xotira bu…","options":["Asosiy xotira","Ichki xotira","Flesh xotira","Doimiy xotira"],"correctIndex":1},
+  {"question":"IP (Instruction Pointer) – registrining vazifasini ko`rsating?","options":["buyruqlar sanagichi registridir.","Tartib bo‘yicha bajarilishi kerak bo‘lgan buyruqlarning xotiradagi adresini ko‘rsatib turadi.","Unda tartib bo‘yicha bajarilishi kerak bo‘lgan buyruq yozilgan bo‘ladi.","Xotiraning faol yacheykasi manzilini o`z ichiga oladi."],"correctIndex":1},
+  {"question":"Xotira yacheykalarini adreslashda 216  ta adresga qancha ma`lumotni joylashtirish mumkin bo`ladi.","options":["64 Kb","16 Kb","2 Gb","1024 bayt"],"correctIndex":0},
+  {"question":"Xotira yacheykalarini adreslashda 232  ta adresga qancha ma`lumotni joylashtirish mumkin bo`ladi.","options":["4 Gb","16 Gb","32 Gb","1024 Mb"],"correctIndex":0},
+  {"question":"Xotira yacheykalarini adreslashda 28  ta adresga qancha ma`lumotni joylashtirish mumkin bo`ladi.","options":["256 bayt","1 Kb","8 bayt","2 Kb"],"correctIndex":2},
+  {"question":"Xotira yacheykalarini adresslashda nechilik kod ishlatiladi.","options":["16 lik","2 lik","8 lik","10 lik"],"correctIndex":1},
+  {"question":"Xotirani boshqarish deganda nimani tushunasiz?","options":["Xotiraga murojaatni tashkil etish, uning hisobini olib borish va dasturlar o’rtasida xotirani taqsimlash tushuniladi.","Tezkor xotirani hajmini kattalashtirish orqali uning ishlash faoliyatini tezlashtirish tushuniladi.","Qattiq diskdagi ma’lumotlarni zichlab, uning bo’sh joyi hajmini oshirish turish tushuniladi.","Kichik disklarga ma’lumotlarni yozish qurilmalarini boshqarish tushuniladi."],"correctIndex":0},
+  {"question":"Xotirani boshqarish funksiyasi qanday dasturga yuklangan?","options":["Operasion tizimga","Translyatorlarga","Rezident dasturlarga","Yuklanuvchi dasturga"],"correctIndex":0},
+  {"question":"L1 darajali kesh xotira asosan qayerda joylashadi.","options":["Protsessorda","Tizimli platada","Tizim blokida","Asosiy xotira tarkibida"],"correctIndex":0},
+  {"question":"Dinamik TXQda bir bit axborotni saqlash uchun nechta asosiy sxemalar kerak bo‘ladi.","options":["1 ta tranzistor va 1 ta kondensator","1 ta tranzistor","1 ta tranzistor va 1 registr","6 ta trigger"],"correctIndex":0},
+  {"question":"Statik TXQda esa bir bit axborotni saqlash uchun nechta asosiy sxemalar kerak bo‘ladi.","options":["6 ta tranzistor va 1 ta kondensator","1 ta tranzistor","1 ta tranzistor va 1 registr","6 ta transistor"],"correctIndex":3},
+  {"question":"Ulanish nuqtalari ikki tomonda joylashtirilgan xotira modulini ko`rsating?","options":["DIMM (Dual Inline Memory Module)","SIMM (Single Inline Memory Module)","EDO (Extended Data Output)","DDR (Double Data Rate)"],"correctIndex":0},
+  {"question":"Ulanish nuqtalari bir tomonda joylashtirilgan xotira moduli bu…","options":["SIMM (Single Inline Memory Module)","DIMM (Dual Inline Memory Module)","EDO (Extended Data Output)","DDR (Double Data Rate)"],"correctIndex":0},
+  {"question":"Qattiq diskning har bir mantiqiy qismi haqidagi ma’lumotlar qayerda saqlanadi?","options":["Har bir mantiqiy qismning yuklovchi sektorida","Tezkor xotirada","Qattiq diskning o’zak katalogida","Joriy kataloglarda"],"correctIndex":0},
+  {"question":"Bufer nima?","options":["Oraliq ma’lumotlarni vaqtincha saqlab turuvchi xotira bloke","Boshlang’ich ma’lumotlarni saqlab turuvchi vaqtincha xotira","Oraliq ma’lumotlarni saqlab turuvchi tezkor xotira","Oxirgi ma’lumotni saqlab turuvchi vaqtinchalik disk"],"correctIndex":0},
+  {"question":"“INFORMATIKA VA AXBOROT TEXNOLOGIYaLARI FANI” soʻzida qancha bayt axborot bor?","options":["43","42","64","38"],"correctIndex":0},
+  {"question":"ASCII kodlash tizimida bitta belgining axborot oʻlchami necha baytni tashkil etadi?","options":["1","8","2","1024"],"correctIndex":0},
+  {"question":"ASCII kodlash tizimida Matndagi belgilar soni K = 10218 bo`lsa, Matning axborot hajmi qancha?","options":["10218 bayt","10218 bit","8 kbayt","20436 bayt"],"correctIndex":0},
+  {"question":"UNICODE kodlash tizimida bitta belgining axborot oʻlchami necha baytni tashkil etadi?","options":["2","1","8","1024"],"correctIndex":0},
+  {"question":"UNICODE kodlash tizimida Matndagi belgilar soni K = 10218 bo`lsa, Matning axborot hajmi qancha?","options":["20436 bayt","10218 bayt","10218 bit","8 kbayt"],"correctIndex":0},
+  {"question":"Tezkor xotira nima asosida yasaladi?","options":["tranzistorlar","kondensatorlar","rezistorlar","diodlar"],"correctIndex":0},
+  {"question":"Dinamik tezkor xotiraning har bir katakchasi uchun nechta tranzistor kerak bo’ladi?","options":["2","3","4","6"],"correctIndex":0},
+  {"question":"Statik tezkor xotiraning har bir katakchasi uchun nechta tranzistor kerak bo’ladi?","options":["6","2","3","4"],"correctIndex":0},
+  {"question":"Winchesterlarni asosiy plataga ulash uchun qaysi shinadan foydalaniladi: 1) IDE; 2) PCI; 3) SATA?","options":["1 va 3","1 va 2","2 va 3","barchasi"],"correctIndex":0},
+  {"question":"SSD disklar nimalardan yasaladi?","options":["elektron mikrosxemalardan","optik xususiyatlarga ega materiallar","magnitik xususiyatlarga ega materiallardan","polimer materiallardan"],"correctIndex":0},
+  {"question":"Standart DVD disklarning sig’imi necha GB?","options":["4,7","3,3","6","4"],"correctIndex":0},
+  {"question":"Ikki qatlamli DVD disklarning sig’imi necha GB?","options":["9,4","4,7","8,5","9,0"],"correctIndex":2},
+  {"question":"Optik disklarning yangi standarti qanday nomlanadi?","options":["Blue Ray","Blue Tooth","Green Card","Yellow Discs"],"correctIndex":0},
+  {"question":"Optik disklarning yangi standarti Blue Ray disklarning hajmi necha GB?","options":["25","17","21","29"],"correctIndex":0},
+  {"question":"Flesh xotiralar qachondan boshlab ishlab chiqarilayapti?","options":["2001","2003","2005","1999"],"correctIndex":3},
+  {"question":"Flesh xotiralar qaysi shinaga ulanadi?","options":["USB","FSB","PCI","SATA"],"correctIndex":0},
+  {"question":"PCI Expres 2.0 spetsifikatsiyasi qachondan boshlab ishlab chiqarila boshlandi?","options":["2007 y","2003 y","2010 y","2000 y"],"correctIndex":0},
+  {"question":"PCI Expres 3.0 spetsifikatsiyasi qachondan boshlab ishlab chiqarila boshlandi?","options":["2010 y","2007 y","2003 y","1996 y"],"correctIndex":0},
+  {"question":"Chipset nimaga xizmat qiladi?","options":["asosiy plata yasash uchun","tezkor xotira yig’ish uchun","videoprosessor platasini yig’ish uchun","dasturiy ta’minotni boshqarish uchun"],"correctIndex":3},
+  {"question":"Qaysi qurilmalar odatda asosiy plataga joylangan bo’ladi: 1) ovoz platasi; 2) mahalliy tarmoq platasi; 3) tezkor xotira?","options":["1 va 2","1 va 3","2 va 3","barchasi"],"correctIndex":3},
+  {"question":"Quyidagi shina va qurilmalardan qaysilariga janubiy ko’prik xizmat ko’rsatadi: 1) tezkor xotira; 2) videoplata; 3) USB; 4) SATA; 5) PCI?","options":["3, 4 va 5","1 va 2","1, 2 va 3","2, 3 va 4"],"correctIndex":0},
+  {"question":"Mikroprosessorlar quyidagi uzilishlarning qaysilaridan foydalanadilar: 1) davriy uzilishlar; 2) avariya uzilishlari; 3) talabga ko’ra uzilishlar?","options":["1 va 3","1 va 2","2 va 3","barchasi"],"correctIndex":3},
+  {"question":"Davriy uzilishlardan qaysi qurilmalarga xizmat ko’rsatishda foydalaniladi?","options":["klaviatura","printer","DVD ROM","vinchester"],"correctIndex":0},
+  {"question":"Quyidagi shina va qurilmalardan qaysilariga shimoliy ko’prik xizmat ko’rsatadi: 1) tezkor xotira; 2) videoplata; 3) USB; 4) SATA; 5) PCI?","options":["1 va 2","1, 2 va 3","2, 3 va 4","3, 4 va 5"],"correctIndex":0},
+  {"question":"Talabga ko’ra uzilishlardan qaysi qurilmalarga xizmat ko’rsatishda foydalaniladi?","options":["printer","klaviatura","sichqoncha","tezkor xotira"],"correctIndex":2},
+  {"question":"Tezkor xotira shina asosiy plataga qaysi orqali ulanadi?","options":["FSB","USB","PCI","SATA"],"correctIndex":0},
+  {"question":"Printer asosiy plataga qaysi shina orqali ulanadi?","options":["SATA","FSB","USB","PCI"],"correctIndex":2},
+  {"question":"Davriy uzilishlardan qaysi qurilmalarga xizmat ko’rsatishda foydalaniladi?","options":["tezkor xotira","printer","DVD ROM","vinchester"],"correctIndex":2},
+  {"question":"Protsessor asosiy nechta qismdan tashkil topgan?","options":["4","3","5","6"],"correctIndex":0},
+  {"question":"Quyidagi kompaniyalarning qaysilari protsessor ishlab chiqaradi?","options":["Intel, AMD, Qualcom","Qualcom, Artel, Fujitsu","AMD, DELL, Asus","Acer, Asus, HP"],"correctIndex":0},
+  {"question":"Boshqaruv bloki vazifasi to’g’ri ko’rsatilgan qatorni ko’rsating.","options":["Har bir ko’rsatman dekodlaydi","Mantiqiy amallarni bajaradi","Arifmetik amallarni bajaradi","Ma’lumotlarni tezkor xotiraga saqlaydi"],"correctIndex":0},
+  {"question":"Protsessor tomonidan hisob-kitoblarni bajarish tezligini boshqaradigan kichik tebranuvchi kristall qayerda joylashgan?","options":["Boshqaruv blokida","ALU da","Accumulator registrida","L1 keshda"],"correctIndex":0},
+  {"question":"Xotira uchun manzilni saqlaydigan registr turini ko’rsating","options":["Manzil registry AR","Ma’lumotlar registri DR","Ko’rsatmalar registri IR","Dastur hisoblagichi PC"],"correctIndex":0},
+  {"question":"____ operandni xotira joyidan o'qishni saqlaydigan 16 bitni o'z ichiga oladi. Bo’sh joyga mos qatorni toping","options":["Malumotlar registry DR","Ko’rsatmalar registri IR","Dastur hisoblagichi PC","Vaqtinchalik registr (TR)"],"correctIndex":0},
+  {"question":"Protsessorlar asosan qaysi elementdan ishlab chiqariladi?","options":["Kremniy","Temir","Mis","Oltin"],"correctIndex":0},
+  {"question":"Mahsulot qatori suffiksi da U yozuvi nima anglatadi","options":["quvvatni tejovchi noutbuklar uchun moʻljallangan protsessorni","gaming noutbuklar uchun moʻljallangan protsessorni","maximal ishlovchi noutbuklar uchun moʻljallangan protsessorni","grafik noutbuklar uchun moʻljallangan protsessorni"],"correctIndex":0},
+  {"question":"Mahsulot qatori suffiksi da T yozuvi nima anglatadi?","options":["Quvvat uchun optimallashtirilgan","Mobil uchun optimallashtirilgan yuqori unumdorlik","Diskret grafiklarni talab qiladi","Mobile quvvati juda kam"],"correctIndex":1},
+  {"question":"Yuqori darajadagi harbiy va sanoat serverlari va ish stantsiyalarida foydalanish uchun mo'ljallangan protsessorni ko’rsating","options":["Intel Xeon","Cyrix","UltraSPARC","Intel Core i9"],"correctIndex":0},
+  {"question":"Xeon brendi kompaniya tomonidan qachon taqdim etilgan?","options":["1998 yil iyun","1995 yil iyul","1998 yil iyun","1998 yil iyul"],"correctIndex":0},
+  {"question":"Tizimning asosiy jarayoni o'rnatilgan tizimlarga kiritilgan ……….. bilan belgilanadi.","options":["Mikroprotsessor","Tezkor xotira","Doimiy xotira","Ona plata"],"correctIndex":0},
+  {"question":"…………… umumiy maqsadli kirish va chiqish protsessorlari (GPIO) deb ataladi","options":["Mikrokontroller","Protsessor","O'rnatilgan protsessor","Raqamli signal protsessori"],"correctIndex":0},
+  {"question":"Fetch - bu qanday funksiya?","options":["xotiradan buyruqni oladigan va RAMga uzatuvchi","ko'rsatmalarni tahrirlash mumkin bo'lgan jarayon","operandlarni ALU ga etkazib berish va operatsiya natijasini saqlash","raqamlarni solishtiruvchi"],"correctIndex":0},
+  {"question":"Kompyuterga ma'lumot kiritish yoki undan ma'lumot olish uchun ishlatiladigan qurilma bu-?","options":["Tashqi qurilmalari","Xotira qurilmalari","Kiritish qurilmalari","Chiqarish qurilmalari"],"correctIndex":0},
+  {"question":"Ma’lumotlarni chiqarish uchun xizmat qiladigan qurilmalarni belgilang","options":["monitorlar, printerlar, Kalonka","sichqoncha, klaviatura, mikrafon","mikrafon, monitorlar, printerlar","monitorlar, printerlar, skaner"],"correctIndex":0},
+  {"question":"Ma’lumotlarni kiritish uchun xizmat qiladigan qurilmalarni belgilang","options":["sichqoncha, klaviatura, mikrafon","monitorlar, printerlar, Kalonka","mikrafon, monitorlar, printerlar","monitorlar, printerlar, skaner"],"correctIndex":0},
+  {"question":"………. - bu kompyuter yoki boshqa axborot moslamasi kabi axborotni qayta ishlash tizimiga ma'lumotlar va boshqaruv signallarini taqdim etish uchun ishlatiladi","options":["Kiritish qurilmalari","Tashqi qurilmalari","Xotira qurilmalari","Chiqarish qurilmalari"],"correctIndex":0},
+  {"question":"Birinchi kompyuter monitori qachon taqdim etilgan?","options":["1973-yil 1-martda","975-yil 1-mayda","1983-yil 1-martda","1983-yil 1-mayda"],"correctIndex":0},
+  {"question":"AMD va Intel qaysi yil VGA-ni qo'llab-quvvatlashni to'xtatishini e'lon qilishdi?","options":["2010","2011","2012","2013"],"correctIndex":2},
+  {"question":"Assemblerlar deyiladi, agar tarjimon dastur:","options":["Assembler tilida yozilgan dasturlarni tarjima qilishga mo‘ljallangan bo‘lsa;","Yuqori darajali algoritmik tilda yozilgan dasturni tarjima qilishga mo‘ljallangan bo‘lsa;","Dasturni hosil qilish jarayonida tarjima qilishga mo‘ljallangan bo‘lsa;","To‘g‘ri javob yo‘q."],"correctIndex":0},
+  {"question":"Assemblerlash jarayonidan so‘ng hosil qilingan dastur ko‘rinishiga … deyiladi:","options":["Boshlang‘ich modul;","Obyektli modul;","Yuklanuvchi modul;","Absolyut fayl."],"correctIndex":1},
+  {"question":"Assemblerda Int 11h buyrug‘i nima uchun ishlatiladi?","options":["Komputer konfiguratsiyasi aniqlashda;","Tezkor xotira hajmini aniqlashda;","Tizimli soat bilan ishlash uchun;","Operatsion tizimni qayta yuklash uchun."],"correctIndex":0},
+  {"question":"Assemblerda ushbu 0ef15h yozuvi nimani bildiradi?","options":["16 lik sonni ifodalaydi;","Satrli yozuvni ifodalaydi;","2 lik sonni ifodalaydi;","Ma’no bildirmaydigan ifoda."],"correctIndex":0},
+  {"question":"int 19h uzilish dastur tarkibida qanday maqsadda qo‘llaniladi?","options":["Tizimni qayta yuklash funksiyasi","Aniql vazifasi yo‘q;","Satrlarni ekranga chiqaradi","Tizimli taymer xizmatini amalga oshiradi."],"correctIndex":0},
+  {"question":"Microsoft firmasi tomonidan ishlab chiqilgan assembler dasturlarini kompilyatsilashda ishlatiladigan paket nomini ko`rsating?","options":["MASM (Macro Assembler).","TASM (Turbo Assembler).","WASM (Watcom Assembler).","NASM (Netwide Assembler)."],"correctIndex":0},
+  {"question":"Borland firmasi tomonidan ishlab chiqilgan assembler dasturlarini kompilyatsilashda ishlatiladigan paket nomini ko`rsating?","options":["TASM (Turbo Assembler).","MASM (Macro Assembler).","WASM (Watcom Assembler).","NASM (Netwide Assembler)."],"correctIndex":0},
+  {"question":"Watcom firmasi tomonidan ishlab chiqilgan assembler dasturlarini kompilyatsilashda ishlatiladigan paket nomini ko`rsating?","options":["WASM (Watcom Assembler).","MASM (Macro Assembler).","TASM (Turbo Assembler).","NASM (Netwide Assembler)."],"correctIndex":0},
+  {"question":"MSDOS, Windows, Linux kabi operatsion tizimlarda ishlay oladigan, 16-, 32- hatto 64-razryadli protsessorlar uchun ham qulay ish muhitiga ega bo‘lgan kompilyator nomini ko`rsating?","options":["NASM (Netwide Assembler).","MASM (Macro Assembler).","TASM (Turbo Assembler).","WASM (Watcom Assembler)."],"correctIndex":0},
+  {"question":"…. bu kompilyator ham NASM ning takomillashtirilgan versiyasi sanaladi.","options":["YASM (Yet another assembler).","MASM (Macro Assembler).","TASM (Turbo Assembler).","WASM (Watcom Assembler)."],"correctIndex":0},
+  {"question":"Drayverlar nima?","options":["Kompyuter bilan qurilmalar o’rtasidagi mulokotni o’rnatuvchi vositalar;","Amaliy dasturlar;","Operatsion tizimlarning bir turi;","Utilitlar;"],"correctIndex":0},
+  {"question":"Operasion tizimlar qanday dasturlar tarkibiga kiradi?","options":["tizimli dasturlar;","tizimli dasturlash tillari;","amaliy dasturlar;","ma’lumotlar bazasini boshqarish tizimlari;"],"correctIndex":0},
+  {"question":"Standart tashqi qurilmalar drayverlari, qurilmalarni ishga tayyorligini tekshiruvchi test dasturlari va boshlang’ich yuklash dasturlari qanday dastur tarkibiga kiradi?","options":["BIOS","CMOS","DOS","MSDOS"],"correctIndex":0},
+  {"question":"Barcha resurslari faqat bitta dastur uchun taqsimlangan kompyuterlar to’g’ri ko’rsatilgan javobni toping.","options":["Bir dasturli kompyuterlar;","Ko’p dasturli kompyuterlar;","Ko’p masalali kompyuterlar;","Bir foydalanuv"],"correctIndex":0},
+  {"question":"Birinchi hisoblash qurilmasini ko’rsating.","options":["abak","cho’t","arifmometr","kalkulyator"],"correctIndex":0},
+  {"question":"Abak necha yillik tarixga ega?","options":["olti ming yillik","ming yillik","ikki ming yillik","besh yuz yillik"],"correctIndex":0},
+  {"question":"Logarifmik lineykadan nima maqsadda foydalanilgan?","options":["arifmetik amallarni bajarish uchun","egri chiziq grafigini chizish uchun","to’g’ri burchakli uchburchak chizish uchun","barcha javoblar to’g’ri"],"correctIndex":3},
+  {"question":"Logarifmik lineykalar qachon yaratilgan?","options":["XVII asrda","XIX asrda","XI asrda","ikki ming yil oldin"],"correctIndex":0},
+  {"question":"Birinchi ommaviy arifmometrni kim yaratgan?","options":["Paskal","Leybnis","Bebbij","Napoleon"],"correctIndex":1},
+  {"question":"Birinchi ommaviy arifmometr qayerda yaratilgan?","options":["Fransiyada","Angliyada","AQShda","Rossiyada"],"correctIndex":0},
+  {"question":"OpenMP tizimi bu?","options":["Umumiy hotira tizimlari uchun parallel dasturlarni yozish mexanizmi.","Tayyor dasturiy ta’minotdan foydalinish.","Samarali ishlaydigan dastur kodini hosil qilish mumkin.","Optimallashtirilgan dasturni avtomatik parallellashtirish."],"correctIndex":0},
+  {"question":"OpenMP – dastur strukturasi quydagidan tashkil topadi.","options":["Ketma-ket va parallel qismlar.","Asosiy va tugatish qismlar.","Sonli va aralash usullar.","Taqsimlash va amalga oshirish."],"correctIndex":0},
+  {"question":"Parallel dasturlashda umumiy o’zgaruvchi bu…","options":["Har doim bir nusxada bo’ladi va barcha oqimlarga bir nom ostida murojaat qilish imkoniga ega bo’ladi.","Lokal o’zgaruvchini e’lon qilish mazkur o’zgaruvchining nusxalarini har bir oqimda yaratadi.","Lokal o’zgaruvchining qiymati bir oqimda o’zgarsa boshqa oqimdagi nusaxsining qiymatiga ta’sir qilmaydi.","Parallel sohadagi barcha oqimlar dasturning bir xil kod qismini bajardi."],"correctIndex":0},
+  {"question":"Parallel sohada barcha o’zgaruvchilar quydagi guruhga bo’linadi:","options":["Umumiy (SHARED) va lokal (PRIVATE)","Ishni taqsimlash va moslashtirish","Umumlashtirish","Parallelashtirish"],"correctIndex":0},
+  {"question":"OpenMP paketining kamchiliklari?","options":["Barcha javoblar to`g`ri.","OpenMP API yagona foydalanuvchi uchun mo’ljallangan.","Dasturchilar OpenMP API to’g’ri foydalanib dastur tuzishlari kerak.","OpenMP API faqatgina murojaat qilgandan keyingina ishlaydi."],"correctIndex":0},
+  {"question":"OpenMP API (Application Program Interface) bu…","options":["Umumiy xotirali parallelashgan C, C-- va Fortran dasturlari uchun komplyator diektivalarini, kutubxonalarni va o’zgaruvchilar tavsifini jamlangan paket hisoblanadi.","Hisoblash klasteri kommunikatsion muhit bilan bog’langan, ko’plab tugunlardan tashkil topgan tizim sanaladi.","Bu tizim yuqori tezlik ega kanal orqali bog’langan, ajratilgan mashina (tugun) massivi qilib qurilgan, superkompyuter modeli sifatida foydalaniladi.","Parallel superkompyuterlar bo’lib, ularning tipik vakili MPP (massive parallel processing) hisoblanadi."],"correctIndex":0},
+  {"question":"Taqsimlangan xotirali tizimlar bu…","options":["Parallel superkompyuterlar bo’lib, ularning tipik vakili MPP (massive parallel processing) hisoblanadi.","Umumiy xotirali parallelashgan C, C-- va Fortran dasturlari uchun komplyator diektivalarini, kutubxonalarni va o’zgaruvchilar tavsifini jamlangan paket hisoblanadi.","Hisoblash klasteri kommunikatsion muhit bilan bog’langan, ko’plab tugunlardan tashkil topgan tizim sanaladi.","Bu tizim yuqori tezlik ega kanal orqali bog’langan, ajratilgan mashina (tugun) massivi qilib qurilgan, superkompyuter modeli sifatida foydalaniladi."],"correctIndex":2},
+  {"question":"Quydagilardan qaysi biri parallel xotira turlariga kiradi?","options":["Barcha javoblar to‘g‘ri","Umumiy xotira","Taqsimlangan xotira","Gibrid xotira"],"correctIndex":0},
+  {"question":"OpenMP quydagicha qismlardan tashkil topgan. 1. Direktivalar 2. Funksiyalar kutubxonasi 3. O‘zgaruvchi funksiyalar 4. Bir qator o‘zgaruvchilar 5. Obyektlar sinfi","options":["1, 2, 4","2, 3, 5","2, 4, 5","1, 2, 3"],"correctIndex":0},
+  {"question":"Umumiy xotira bilan birga ko'p protsessorli tizimlarda multi-threadli dasturlar dasturlash uchun mo'ljallangan API.","options":["OpenMP","MPI","C--","C"],"correctIndex":0},
+  {"question":"OpenMP dastur strukturasi uchun noto‘g‘ri juftlikni ko‘rsating?","options":["Constanta qism","Ketma-ket qism","Parallel qism","Umumiy va local"],"correctIndex":0},
+  {"question":"Masala tuzilishidan foydalanadigan va bitta katta masalani yechimini bir-biriga bog’liq bo'lsa ham, sodda bo’lgan kichik masalalar yechimi bilan almashtirishga imkon beradigan ilmiy usul.","options":["Dekompozitsiya","Kompozitsiya","Aproksimatsiya","Interpolyatsiya"],"correctIndex":0},
+  {"question":"Ko’p sonli ma’lumotlarni parallel ravishda qayta ishlanishi mumkin bo’lgan kichik qismlarga ajratish.","options":["Ma’lumotlarni dekompozitsiyalash","Parallel dasturlash","Konveyerli ishlov berish","Buyruqlarni qayta ishlash"],"correctIndex":0},
+  {"question":"Protsessor buyrug`i bu…","options":["Qanday harakat bajarilishi haqidagi maxsus ikkilik kodli so’zlar birligidir.","Kompyuter tili to'g'ridan-to'g'ri kompyuterning markaziy protsessor qurilmasi tomonidan bajariladigan ko'rsatmalar to'plamidir.","Mashina kodi to'g'ridan-to'g'ri kompyuterning markaziy protsessor qurilmasi tomonidan bajariladigan ko'rsatmalar to'plamidir.","Barchasi to`g`ri."],"correctIndex":3},
+  {"question":"Protsessorning ishlashi asosan quyidagi bosqichlardan iborat: 1. Buyruqni o’qish; 2. Buyruqni deshifrlash; 3. Buyruqlarni yozish; 4. Operandlarni o’qish; 5. Buyruqni bajarish; 6. Natijani yozish;","options":["1 2 4 5 6","2 3 5 6","1 3 4 5 6","2 3 4 5"],"correctIndex":0},
+  {
+    "question": "Murakkab bo‘lgan hisoblashlar talab qilinadigan, ilmiy va texnik masalalarni echishda foydalanilmoqda. Ular yordamida - to‘qnashuvchi galaktikalarni modellashtirish, yangi dori vositalarini sintez qilish, yangi loyihalanayotgan uchish apparatlari atrofidagi havo oqimini modellashtirish kabi masalalarini yechish uchun yo`naltirilgan kompyuterlar turini ko`rsating?",
+    "options": ["Superkompyuterlar", "Meynfremlar", "O‘rnatilgan kompyuterlar – mikrokontrollerlar", "Ishchi stansiyalardan iborat komplekslar(Klasterlar)"],
+    "correctIndex": 0
+  },
+  {"question":"Simvolli ma’lumotlarga qaysi kodlash tizimini keltirish mumkin.","options":["ASCII va UNICODE","True va false","American Standard Code for Information Interchange","Barcha javoblar to`g`ri"],"correctIndex":3},
+  {"question":"Qatorlar ko‘rinishidagi ma’lumotlarga to`g`ri ta`rifni ko`rsating.","options":["Bu xildagi ma’lumotlarning oxirida maxsus belgi yoki qatorning uzunligini ko‘rsatuvchi qismi mavjud bo‘ladi","Bunda o‘nlik sistemasida yozilgan har bir raqam, ikkilik sistemasidagi to‘rtta raqam bilan almashtiriladi","Mantiqiy ma’lumotlar ya`ni: rost yoki yolg‘on (true yoki false), ya’ni 1 yoki 0","Barcha javob to`g`ri"],"correctIndex":0},
+  {"question":"AMQ (Arithmetic and Logic Unit) qurilmaning vazifasini ko`rsating.","options":["Barcha javob to`g`ri","Xotiradan keladigan ma’lumotlar bilan arifmetik va mantiqiy operasiyalarning bajarilishini amalga oshiradi","Chiqish natijasini shakllantiradi","Kerakli amalni bajarilishini va olingan natijani ko’rsatilgan manzil bo’yicha joylashtirishni nazorat qiladi"],"correctIndex":0}
+]
